@@ -1,0 +1,16 @@
+aws_region                 = "us-east-1"
+vpc_name                   = "cmtr-6pajwelx-vpc"
+public_subnet1_name        = "cmtr-6pajwelx-public-subnet1"
+public_subnet2_name        = "cmtr-6pajwelx-public-subnet2"
+ssh_sg_name                = "cmtr-6pajwelx-sg-ssh"
+http_sg_name               = "cmtr-6pajwelx-sg-http"
+lb_sg_name                 = "cmtr-6pajwelx-sg-lb"
+load_balancer_name         = "cmtr-6pajwelx-lb"
+blue_target_group_name     = "cmtr-6pajwelx-blue-tg"
+green_target_group_name    = "cmtr-6pajwelx-green-tg"
+blue_asg_name              = "cmtr-6pajwelx-blue-asg"
+green_asg_name             = "cmtr-6pajwelx-green-asg"
+blue_launch_template_name  = "cmtr-6pajwelx-blue-template"
+green_launch_template_name = "cmtr-6pajwelx-green-template"
+blue_weight                = 100
+green_weight               = 0
